@@ -1,11 +1,3 @@
-<!--
-BEFORE PUBLISHING (delete this comment afterwards):
-1. Re-run notebooks 01 -> 02 -> 03 top to bottom so saved outputs match the code.
-2. Export the 7 figures listed below into reports/figures/ using the exact file names shown.
-3. Fill in the [BRACKETED] industry placeholders once the industry chart is regenerated.
-4. Confirm the dataset link and licence in the "Data" section.
--->
-
 # Data Jobs Intelligence
 ### What do employers actually ask for when they hire for data roles?
 
