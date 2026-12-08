@@ -68,7 +68,11 @@ Only **509 of 1,569 postings (32%)** state a salary. Among those, the typical (m
 ![Figure 6 — How advertised salary grows with experience](reports/figures/06_salary_by_experience.png)
 
 ### 6. Hiring comes from many industries
+<<<<<<< HEAD
 About **32% of postings are explicitly marked remote**; the rest do not say either way (that does not mean on-site). Industry results show **IT Services and IT Consulting, Staffing and Recruiting, and Software Development** leading.
+=======
+About **32% of postings are explicitly marked remote**; the rest do not say either way (that does not mean on-site). Industry results show **IT Services and IT Consulting**, **Staffing and Recruiting** and **Software Development** leading.
+>>>>>>> 60352e2 (Update README: fix links, remove outdated sections)
 
 ![Figure 7 — Industries with the most data-job postings](reports/figures/07_top_industries.png)
 
@@ -112,7 +116,11 @@ About **32% of postings are explicitly marked remote**; the rest do not say eith
 ## Data
 
 A public LinkedIn job-postings dataset (2023–2024): `postings.csv`, `job_skills.csv`, `skills.csv`, `company_industries.csv`.
+<<<<<<< HEAD
 **Source:** *[https://www.kaggle.com/datasets/arshkon/linkedin-job-postings]*
+=======
+**Source:** *https://www.kaggle.com/datasets/arshkon/linkedin-job-postings*. 
+>>>>>>> 60352e2 (Update README: fix links, remove outdated sections)
 
 ---
 
