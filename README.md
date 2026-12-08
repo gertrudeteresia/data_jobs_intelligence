@@ -116,11 +116,7 @@ About **32% of postings are explicitly marked remote**; the rest do not say eith
 ## Data
 
 A public LinkedIn job-postings dataset (2023–2024): `postings.csv`, `job_skills.csv`, `skills.csv`, `company_industries.csv`.
-<<<<<<< HEAD
-**Source:** *[https://www.kaggle.com/datasets/arshkon/linkedin-job-postings]*
-=======
 **Source:** *https://www.kaggle.com/datasets/arshkon/linkedin-job-postings*. 
->>>>>>> 60352e2 (Update README: fix links, remove outdated sections)
 
 ---
 
